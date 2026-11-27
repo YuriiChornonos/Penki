@@ -13,15 +13,15 @@ public class Player {
     this.name = name;
   }
 
-  // Removes the topmost card from the deck, adds it to hand and prints the card
+  // Removes the topmost card from the deck, adds it to hand and returns the card
   public Card drawCard(Deck deck) {
-    Card card = deck.getDeck().remove(deck.getDeck().size() - 1);
+    Card card = deck.draw();
     hand.add(card);
     return card;
   }
 
   public void drawPenki(Deck deck) {
-    Card card = deck.getDeck().remove(deck.getDeck().size() - 1);
+    Card card = deck.draw();
     penki.add(card);
   }
 

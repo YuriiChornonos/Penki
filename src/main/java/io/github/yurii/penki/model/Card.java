@@ -1,16 +1,24 @@
 package io.github.yurii.penki.model;
 
 public class Card {
-  private String suit;
-  private int rank;
+  private Suit suit;
+  private Rank rank;
 
-  public Card(String suit, int rank) {
+  public Card(Suit suit, Rank rank) {
     this.suit = suit;
     this.rank = rank;
   }
 
+  public Rank getRank() {
+    return rank;
+  }
+
+  public Suit getSuit() {
+    return suit;
+  }
+
   @Override
   public String toString() {
-    return rank + suit;
+    return "|" + rank.getRank() + suit.getSuit() + "|";
   }
 }
